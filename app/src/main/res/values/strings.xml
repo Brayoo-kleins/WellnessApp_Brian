@@ -1,0 +1,46 @@
+<resources>
+
+    <string name="app_name">WellnessApp_Brian</string>
+
+    <string name="Meditation">
+        Types of meditation
+        1. Mindfulness Meditation
+        2. Focused Meditation
+        3. Forcused Meditation
+        4. Movement Meditation
+        5. Visualization Meditation
+
+    </string>
+
+    <string name="motives">
+        Daily Motives
+        1. Show up every day—consistency beats motivation.
+        2. Small progress is still progress—keep going.
+        3. Discipline will take you further than feelings ever will.
+        4. Stay patient—your hard work will pay off.
+        5. Make your future self proud with what you do today.
+
+
+
+    </string>
+
+    <string name="alerts">
+        1. Time to hydrate—your body needs it 💧
+        2. Don’t forget to drink water—stay fresh and focused.
+        3. A quick sip now keeps fatigue away later.
+        4. Hydration check—have you had water in the last hour?
+        5. Drink up! Your energy depends on it.
+
+    </string>
+
+    <string name="exercise">
+        1. Time to move—every step counts! 🏃‍♂️
+        2. Start now—your future self will thank you.
+        3. Small efforts today build big results tomorrow.
+        4. Get up, get active, feel alive!
+        5. Your body loves consistency—let’s go!
+
+    </string>
+
+
+</resources>
